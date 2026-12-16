@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-235526-C422-PinnedCirclesForceMoreThanHalfAsManyDistinctDistances",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0795056834433b844e7d1833853ac1eec4022f615cade07cd9fb6b42709cd34e",
+      "source": {
+        "revision": "c980bf5349249777812153f0ba7c2b32a3adc4a5",
+        "path": "README.md",
+        "sha256": "66a3c0e321b640b4f6a0e35c8ed2ec25fd220fdd5a86ca17ccbc78a408af50cf",
+        "authors": [
+          "Paul Erdős",
+          "János Pach"
+        ],
+        "locator": "Erdős Problems, Problem 655, main question beneath the problem title, with the bibliography entry Er97e.",
+        "prior_credit": "Paul Erdős and János Pach posed the question. Zach Hunter observed the regular-polygon counterexample, as recorded by T. F. Bloom. The linked Formal Conjectures fork records the disproof."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $D(X)=\\bigl|\\{\\lVert x-y\\rVert_2:x,y\\in X,\\ x\\ne y\\}\\bigr|$ be the total number of distinct Euclidean distances determined by pairs of different points of $X$. Do there exist a real constant $c>0$ and a nonnegative integer $N$ such that for every integer $n\\ge N$ and every $n$-point set $X$ satisfying the assumptions, $D(X)\\ge (1+c)\\frac{n}{2}$?",
+          "title": "Erdős and Pach’s question on distinct distances with at most two points on each centered circle",
+          "value": "The formal statement fixes the original geometric hypothesis and makes the global distance bound precise enough to state and verify the known disproof."
+        },
+        "zh": {
+          "statement": "记 $D(X)=\\bigl|\\{\\lVert x-y\\rVert_2:x,y\\in X,\\ x\\ne y\\}\\bigr|$ 为 $X$ 中所有不同点对确定的不同欧氏距离的总数。是否存在实常数 $c>0$ 和非负整数 $N$，使得对每个整数 $n\\ge N$ 以及每个满足假设的 $n$ 点集 $X$，都有 $D(X)\\ge (1+c)\\frac{n}{2}$？",
+          "title": "埃尔德什与帕赫关于以集内点为圆心的圆至多经过另两点时的不同距离数问题",
+          "value": "形式化保留原题的圆心条件，明确下界约束的是整个点集的不同距离总数，从而可以核验已知反例。"
+        }
+      }
+    }
+  }
 }
